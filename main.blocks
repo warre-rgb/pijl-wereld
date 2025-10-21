@@ -1,0 +1,25 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="w{0A[[w-z(Wy$P{7=)Hi" x="0" y="0"></block><block type="device_forever" id="]oeX|lN=viJi/VeFMT$_" x="205" y="0"></block><block type="device_gesture_event" id="Am2/gWg5_3S+Qc({(+8X" x="339" y="159"><field name="NAME">Gesture.TiltLeft</field><statement name="HANDLER"><block type="device_show_leds" id="h!.yTt(U2uf#/-#6tYJ-"><field name="LEDS">`
+        . . # . . 
+        . # . . . 
+        # # # # # 
+        . # . . . 
+        . . # . .
+        `</field></block></statement></block><block type="device_gesture_event" id="wHGkvK^t5kjny[4gVP?J" x="669" y="151"><field name="NAME">Gesture.TiltRight</field><statement name="HANDLER"><block type="device_show_leds" id="t^!:#N-q6B+uQTDTpmR1"><field name="LEDS">`
+        . . # . . 
+        . . . # . 
+        # # # # # 
+        . . . # . 
+        . . # . .
+        `</field></block></statement></block><block type="device_gesture_event" id="^6fL?dgYDO=fA~:bMB^Q" x="970" y="513"><field name="NAME">Gesture.LogoUp</field><statement name="HANDLER"><block type="device_show_leds" id="C^Ln]ecC:TV@yr.9h!2%"><field name="LEDS">`
+        . . # . . 
+        . . # . . 
+        # . # . # 
+        . # # # . 
+        . . # . .
+        `</field></block></statement></block><block type="device_gesture_event" id="oPTwZxm=0Zc~@Z3!lV0f" x="465" y="577"><field name="NAME">Gesture.LogoDown</field><statement name="HANDLER"><block type="device_show_leds" id="fv@ome?%bNTMvD-1-S04"><field name="LEDS">`
+        . . # . . 
+        . # # # . 
+        # . # . # 
+        . . # . . 
+        . . # . .
+        `</field></block></statement></block></xml>
