@@ -1,39 +1,24 @@
-input.onGesture(Gesture.LogoDown, function () {
-    basic.showLeds(`
-        . . # . .
-        . # # # .
-        # . # . #
-        . . # . .
-        . . # . .
-        `)
-})
-input.onGesture(Gesture.TiltRight, function () {
-    basic.showLeds(`
-        . . # . .
-        . . . # .
-        # # # # #
-        . . . # .
-        . . # . .
-        `)
-})
-input.onGesture(Gesture.LogoUp, function () {
-    basic.showLeds(`
-        . . # . .
-        . . # . .
-        # . # . #
-        . # # # .
-        . . # . .
-        `)
-})
-input.onGesture(Gesture.TiltLeft, function () {
-    basic.showLeds(`
-        . . # . .
-        . # . . .
-        # # # # #
-        . # . . .
-        . . # . .
-        `)
-})
 basic.forever(function () {
-	
+    if (input.compassHeading() > 45) {
+        if (input.compassHeading() < 135) {
+            basic.showLeds(`
+                . . # . .
+                . # # # .
+                # . # . #
+                . . # . .
+                . . # . .
+                `)
+        }
+    }
+    if (input.compassHeading() < (false && false)) {
+        if (true) {
+            basic.showLeds(`
+                . . # . .
+                . . # . .
+                # . # . #
+                . # # # .
+                . . # . .
+                `)
+        }
+    }
 })
